@@ -1,77 +1,53 @@
-![Technology in Education Technology Presentation in Blue Peach Illustrative Style](https://user-images.githubusercontent.com/81446846/226108294-2b9eec4d-88f5-4825-a899-d9eab0764976.gif)
+# Hi, I'm Daniel 👋
 
+### Software engineer. I started out fixing phones. Now I build the AI that answers them.
 
-<a href="https://www.credly.com/badges/79de05b4-89a2-430e-957a-0cda3bca4979/public_url" target="blank"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/91db6079-8153-4fcf-b976-5b87a203b3de" /></a>
+I ship complete systems, from database to deploy, and make them work in the real world.
 
+- 🤖 **AI voice agents** that answer a clinic's patient calls and flag urgent cases: **7,000+ calls handled, missed calls down 95%+**
+- 📦 **PeepsTick**, a ticketing SDK I built and published, running in **5 client apps**: [React](https://www.npmjs.com/package/@peepalytics/peepstick-react) · [Node](https://www.npmjs.com/package/@peepalytics/peepstick) · [Python](https://pypi.org/project/peepstick/)
+- 🏢 **[Colliqe](https://colliqe.app)**, my own virtual office for remote teams, live in beta
+- 📰 **[Vollute](https://vollute.com)**, an AI news platform fed by an automated pipeline that runs every 20 minutes
+- 🔐 Building secure software, with a focus on **web and API penetration testing**
 
-```JavaScript 
-const Me = {
-  name: 'Daniel Ochuba Ugochukwu',
-  userName: 'danielochuba',
+```javascript
+const daniel = {
+  role: "Software Engineer",
+  location: "Nigeria (WAT, UTC+1)",
   stack: {
-    frontEnd: ['Vanilla JavaScript', 'TypeScript', 'ES6', 'React.js', 'Redux', 'CSS(SCSS + Tailwind)','NPM', 'Jest', 'Vitest'],
-    backEnd: ['Ruby', 'Ruby on rails', 'Postgresql', 'Node.js', 'AdonisJS', 'Express.js', ],
-    },
-  professionalInterests: ['Web3', 'AI', 'Mobile', `Jw.org`],
-  hobbies: ['Chess', 'Music', 'Soccer', 'nature', 'travel & taste'],
-}
+    frontend: ["TypeScript", "React", "Next.js", "Redux", "Tailwind CSS"],
+    backend: ["Node.js", "Express", "AdonisJS", "Python", "FastAPI", "Django", "Ruby on Rails"],
+    data: ["PostgreSQL", "Supabase", "MySQL", "MongoDB"],
+    ai: ["LLMs", "Embeddings", "Voice AI (ElevenLabs, Retell, Whisper, Twilio)"],
+    mobileAndDesktop: ["React Native", "Flutter", "Rust (Tauri)"],
+    infra: ["AWS", "Docker", "GitHub Actions"],
+  },
+  interests: ["AI agents", "Developer tools", "Web & API security", "JW.org"],
+  hobbies: ["Chess", "Music", "Soccer", "Nature", "Travel & taste"],
+};
 ```
-### You can reach out to me through
+
+### 🛠️ Tools I use
+
 <p align="left">
-<a href="https://twitter.com/ochuba_daniel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shayan123455432" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/daniel-ochuba-ugochukwu/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shayan-khan20" height="30" width="40" /></a>
-<a href="#" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="shayan ali bakhsh" height="30" width="40" /></a>
-<a href="#" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shayan_ali_bakhsh" height="30" width="40" /></a>
-<a href="#" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="kshayan091" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,python,fastapi,django,rails,postgres,supabase,mongodb,docker,aws,rust,tauri,flutter,tailwind,git,linux" alt="My skills" />
 </p>
 
-[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=danielochuba&show_icons=true&theme=onedark)](https://github.com/anuraghazra/github-readme-stats)
+### 📫 Reach me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> 
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> </br>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </br>
-<a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> 
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-<a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-<a href="https://rubyonrails.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> </br>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-<a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> 
-<a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-<a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danielochuba&layout=compact)](https://github.com/danielochuba/github-readme-stats)
-<p align="center">
-  <img src="https://profile-counter.glitch.me/danielochuba/count.svg"/> <br>
-  Stalkers counted, since March 2023
+<p align="left">
+  <a href="mailto:danielochuba78@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/daniel-ochuba-ugochukwu/" target="_blank">LinkedIn</a> ·
+  <a href="https://x.com/ochuba_daniel" target="_blank">X</a> ·
+  <a href="https://daniel-ochuba-ugochukwu.vercel.app/" target="_blank">Portfolio</a> ·
+  <a href="https://calendly.com/danielochuba" target="_blank">Book a call</a>
 </p>
 
+### 📊 GitHub stats
 
-<!--
-**danielochuba/danielochuba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=danielochuba&show_icons=true&theme=onedark" alt="Daniel's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danielochuba&layout=compact&theme=onedark" alt="Top languages" height="165" />
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-
-
+<a href="https://www.credly.com/badges/79de05b4-89a2-430e-957a-0cda3bca4979/public_url" target="_blank"><img width="150" alt="Credly badge" src="https://github.com/user-attachments/assets/91db6079-8153-4fcf-b976-5b87a203b3de" /></a>
